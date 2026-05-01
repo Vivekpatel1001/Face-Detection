@@ -1,0 +1,22 @@
+=== STUDENT RECOGNITION REPORT ===
+
+STUDENT 1:
+  Total detections: 14
+  Frames detected in:
+    - Frame 0: frame_0_face_0.jpg
+    - Frame 25: frame_25_face_1.jpg
+    - Frame 35: frame_35_face_0.jpg
+    - Frame 40: frame_40_face_1.jpg
+    - Frame 45: frame_45_face_1.jpg
+    ... and 9 more detections
+
+STUDENT 2:
+  Total detections: 54
+  Frames detected in:
+    - Frame 5: frame_5_face_0.jpg
+    - Frame 10: frame_10_face_0.jpg
+    - Frame 15: frame_15_face_0.jpg
+    - Frame 20: frame_20_face_0.jpg
+    - Frame 20: frame_20_face_1.jpg
+    ... and 49 more detections
+
